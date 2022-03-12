@@ -1,0 +1,1 @@
+En este diagrama podemos observar todos los comportamientos que puede realizar los diferentes tipos de usuarios dentro de la aplicación.
