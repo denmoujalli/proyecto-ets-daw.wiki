@@ -6,4 +6,4 @@
 
 ***
 
-[Diagrama de Clases.]()
+[Diagrama de Clases.](https://github.com/denmoujalli/proyecto-ets-daw/wiki/Diagrama-de-Clases)
