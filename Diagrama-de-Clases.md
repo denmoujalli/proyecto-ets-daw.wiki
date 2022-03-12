@@ -1,0 +1,1 @@
+Diagrama que muestra el funcionamiento interno de la aplicación.
