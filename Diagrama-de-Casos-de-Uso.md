@@ -1,2 +1,2 @@
 En este diagrama podemos observar todos los comportamientos que puede realizar los diferentes tipos de usuarios dentro de la aplicación.
-![diagra-casos-uso](https://github.com/denmoujalli/proyecto-ets-daw/blob/main/img/diagrama-casos-usos.png)
+![diagrama-casos-uso](https://github.com/denmoujalli/proyecto-ets-daw/blob/main/img/diagrama-casos-usos.png)
