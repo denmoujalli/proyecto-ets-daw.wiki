@@ -1,6 +1,6 @@
 # Proyecto ETS 1ero DAW
 
-<img src="img/Logo.png">
+![logo_app](https://github.com/denmoujalli/proyecto-ets-daw/blob/main/img/Logo.png)
 
 <div align="justify">
 Nuestro proyecto se va a basar en una aplicación que cumple con el objetivo de prestar un tipo de información al usuario donde le muestra un análisis de los productos más baratos de supermercados o puntos de venta dentro de un ratio de 50km, además contará con ofertas diarias de ciertos productos que solo serán canjeables desde la aplicación.
