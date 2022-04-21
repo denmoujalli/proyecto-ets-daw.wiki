@@ -1,4 +1,6 @@
-# Proyecto ETS 1ero DAW
+[English](#1)
+
+***
 
 <div align="center">
 <img src="https://github.com/denmoujalli/proyecto-ets-daw/blob/main/img/Logo.png/" width="550"/>
@@ -35,3 +37,6 @@ Se tendrá que unir a la membresía de usuarios si se quiere acceder al sistema 
 
 El precio para acceder a las funciones de un usuario premium tendrá un coste de 4,99€/mes. Contaremos planes anuales que tomará un precio de 51,99€/año.
 </div>
+
+***
+<a name="1"></a>
