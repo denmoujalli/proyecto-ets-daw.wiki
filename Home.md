@@ -1,6 +1,6 @@
 # Proyecto ETS 1ero DAW
 
-<img src="https://github.com/denmoujalli/proyecto-ets-daw/blob/main/img/Logo.png/" width="350"/>
+<img src="https://github.com/denmoujalli/proyecto-ets-daw/blob/main/img/Logo.png/" width="550"/>
 
 
 <div align="justify">
