@@ -1,3 +1,7 @@
+[English](#1)
+
+***
+
 # Página inicio
 <div align="justify">
 Será la página que se abrirá en primer lugar a la hora de abrir la aplicación. 
@@ -58,3 +62,4 @@ En caso de ser el centro de venta, se podrá gestionar el añadir productos y of
 </div>
 
 </div>
+<a name="1"></a>
