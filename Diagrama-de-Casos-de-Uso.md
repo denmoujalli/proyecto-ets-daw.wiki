@@ -1,6 +1,3 @@
-[English](#1)
-
-***
 En este diagrama podemos observar todos los comportamientos que puede realizar los diferentes tipos de usuarios dentro de la aplicación.
 
 ![diagrama-casos-uso](https://github.com/denmoujalli/proyecto-ets-daw/blob/main/img/diagrama-casos-usos.png)
@@ -13,7 +10,7 @@ En este diagrama podemos observar todos los comportamientos que puede realizar l
   | Relaciones  | Con actor Premium  |
   | Referencias  | Buscar productos  |
   | Notas  |   |
-  | Autor | Kevin Ruiz Díaz  |
+  | Autor | Kevin Ruiz Díaz y Denisse Moujalli Totesaut |
   | Fecha  | 15/03/2022  |
   
   | Actor  | Premium |
@@ -23,7 +20,7 @@ En este diagrama podemos observar todos los comportamientos que puede realizar l
   | Relaciones  | Con actor cliente  |
   | Referencias  | Buscar productos y acceder ofertas  |
   | Notas  |   |
-  | Autor | Kevin Ruiz Díaz  |
+  | Autor | Kevin Ruiz Díaz y Denisse Moujalli Totesaut |
   | Fecha  | 15/03/2022  |
 
   | Actor  | Establecimiento |
@@ -33,7 +30,7 @@ En este diagrama podemos observar todos los comportamientos que puede realizar l
   | Relaciones  |  |
   | Referencias  | Ofertar productos y publicar ofertas  |
   | Notas  |   |
-  | Autor | Kevin Ruiz Díaz  |
+  | Autor | Kevin Ruiz Díaz y Denisse Moujalli Totesaut |
   | Fecha  | 15/03/2022  |
 
   | Actor  | GPS |
@@ -43,7 +40,7 @@ En este diagrama podemos observar todos los comportamientos que puede realizar l
   | Relaciones  |  |
   | Referencias  | Localizar centro |
   | Notas  |   |
-  | Autor | Kevin Ruiz Díaz  |
+  | Autor | Kevin Ruiz Díaz y Denisse Moujalli Totesaut |
   | Fecha  | 15/03/2022  |
 
   ## Casos de uso
@@ -57,7 +54,7 @@ En este diagrama podemos observar todos los comportamientos que puede realizar l
   | Post-condiciones  |   |
   | Requerimientos  |   |
   | Notas  |   |
-  | Autor | Kevin Ruiz Díaz  |
+  | Autor | Kevin Ruiz Díaz y Denisse Moujalli Totesaut |
   | Fecha  | 15/03/2022  |
 
   | Caso de uso  | Acceder ofertas |
@@ -70,7 +67,7 @@ En este diagrama podemos observar todos los comportamientos que puede realizar l
   | Post-condiciones  | Acumular puntos cuando se acceden a las ofertas especiales |
   | Requerimientos  | Haber pagado la suscripción de clientes Premium |
   | Notas  |   |
-  | Autor | Kevin Ruiz Díaz  |
+  | Autor | Kevin Ruiz Díaz y Denisse Moujalli Totesaut |
   | Fecha  | 15/03/2022  |
 
   | Caso de uso  | Acumular puntos |
@@ -83,7 +80,7 @@ En este diagrama podemos observar todos los comportamientos que puede realizar l
   | Post-condiciones  | |
   | Requerimientos  | Haber pagado la suscripción de clientes Premium |
   | Notas  |   |
-  | Autor | Kevin Ruiz Díaz  |
+  | Autor | Kevin Ruiz Díaz y Denisse Moujalli Totesaut |
   | Fecha  | 15/03/2022  |
 
   | Caso de uso  | Ofertar productos |
@@ -96,7 +93,7 @@ En este diagrama podemos observar todos los comportamientos que puede realizar l
   | Post-condiciones  | |
   | Requerimientos  |  |
   | Notas  |   |
-  | Autor | Kevin Ruiz Díaz  |
+  | Autor | Kevin Ruiz Díaz y Denisse Moujalli Totesaut |
   | Fecha  | 15/03/2022  |
 
   | Caso de uso  | Publicar ofertas |
@@ -109,7 +106,7 @@ En este diagrama podemos observar todos los comportamientos que puede realizar l
   | Post-condiciones  | |
   | Requerimientos  |  |
   | Notas  |   |
-  | Autor | Kevin Ruiz Díaz  |
+  | Autor | Kevin Ruiz Díaz y Denisse Moujalli Totesaut |
   | Fecha  | 15/03/2022  |
 
   | Caso de uso  | Localizar centro |
@@ -122,7 +119,5 @@ En este diagrama podemos observar todos los comportamientos que puede realizar l
   | Post-condiciones  | |
   | Requerimientos  |  |
   | Notas  |   |
-  | Autor | Kevin Ruiz Díaz  |
+  | Autor | Kevin Ruiz Díaz y Denisse Moujalli Totesaut |
   | Fecha  | 15/03/2022  |
-
-<a name="1"></a>
